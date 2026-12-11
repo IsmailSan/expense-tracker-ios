@@ -1,24 +1,15 @@
-//
-//  ContentView.swift
-//  Daily Expense Tracker
-//
-//  Created by MacBook on 08/12/26.
-//
-
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
+    @Environment(\.modelContext) private var modelContext
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        ExpenseFeatureRootView(modelContext: modelContext)
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: Expense.self, inMemory: true)
 }

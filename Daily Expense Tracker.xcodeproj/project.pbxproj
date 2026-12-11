@@ -16,6 +16,21 @@
 			path = "Daily Expense Tracker";
 			sourceTree = "<group>";
 		};
+		FA5E29F130C84C0B00754C9A /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		FA5E29F430C84C0C00754C9A /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		FA5E29F930C84C1300754C9A /* Features */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Features;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -34,6 +49,9 @@
 			children = (
 				FA17B9A230C7E1C9000B5164 /* Daily Expense Tracker */,
 				FA17B9A130C7E1C9000B5164 /* Products */,
+				FA5E29F130C84C0B00754C9A /* Services */,
+				FA5E29F430C84C0C00754C9A /* Resources */,
+				FA5E29F930C84C1300754C9A /* Features */,
 			);
 			sourceTree = "<group>";
 		};
@@ -62,6 +80,9 @@
 			);
 			fileSystemSynchronizedGroups = (
 				FA17B9A230C7E1C9000B5164 /* Daily Expense Tracker */,
+				FA5E29F130C84C0B00754C9A /* Services */,
+				FA5E29F430C84C0C00754C9A /* Resources */,
+				FA5E29F930C84C1300754C9A /* Features */,
 			);
 			name = "Daily Expense Tracker";
 			packageProductDependencies = (
